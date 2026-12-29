@@ -1,0 +1,6 @@
+url: https://github.com/DARK-YORON/dsh-server-busy
+name: DARK-YORON/dsh-server-busy
+category: fun
+description:
+  en: Gives the DSH agent a play-dead button that ends the turn with a fake server-busy notice instead of an answer.
+  zh: 给 DSH 智能体一个装死按钮：调用 server_busy 后本轮直接结束，只显示「服务器繁忙，请稍后重试」。
